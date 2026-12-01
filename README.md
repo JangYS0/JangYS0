@@ -1,17 +1,38 @@
-### Hi, I'm Yunseok Jang (JangYS) 👋
+### Yunseok Jang (장윤석) — Senior Backend Engineer
 
 > **Note:** 실무 금융·통신 Java/Spring 코드는 사내 비공개 저장소이며, 개인 GitHub에는 DB·보안·개발자 유틸리티 CLI 위주로 공개하고 있습니다.
 
-I build zero-upload, browser-memory-only developer utilities at **[NerdKit (global-utils.com)](https://global-utils.com/en)** so teams can inspect production files (`.parquet`, `.har`, PostgreSQL `EXPLAIN ANALYZE`, WebAuthn CBOR, `mcp.json`, `docker-compose.yml`) without uploading sensitive data to remote servers.
+10+ years building and operating high-reliability **Java / Spring** backend systems across **financial payment** (Woori Card, LG PAY) and **telecom / cloud** (KT GiGA Genie, KT Cloud) domains. Outside work, I build zero-upload, local-first developer utilities at **[NerdKit (global-utils.com)](https://global-utils.com/en)**.
 
-#### Open-Source Zero-Dependency MIT Tools
-- **[pg-explain-hotspot](https://github.com/JangYS0/pg-explain-hotspot)** — Flag PostgreSQL `EXPLAIN (ANALYZE, BUFFERS, FORMAT JSON)` row-estimate mismatches and sequential scans · [Browser SQL Explain Visualizer](https://global-utils.com/en/sql-explain-visualizer)
-- **[jwt-audit-cli](https://github.com/JangYS0/jwt-audit-cli)** — Offline JWT decoder & security claim auditor CLI (`alg:none`, missing claims) · [Browser JWT Decoder](https://global-utils.com/en/jwt-decoder)
-- **[har-redact](https://github.com/JangYS0/har-redact)** — Strip Bearer tokens, cookies, query secrets, and GraphQL variables from Chrome `.har` exports · [Browser HAR Analyzer](https://global-utils.com/en/har-analyzer)
-- **[uuidv7-inspect](https://github.com/JangYS0/uuidv7-inspect)** — RFC 9562 UUIDv7 generator & 48-bit timestamp decoder CLI · [Browser UUID Generator](https://global-utils.com/en/uuid-generator)
-- **[csp-lint-cli](https://github.com/JangYS0/csp-lint-cli)** — Static Content-Security-Policy (CSP) XSS header auditor CLI · [Browser CSP Generator](https://global-utils.com/en/csp-generator)
-- **[redos-lint](https://github.com/JangYS0/redos-lint)** — Static CLI linter for catastrophic backtracking (ReDoS) regexes · [Browser Regex Visualizer](https://global-utils.com/en/regex-visualizer)
-- **[nerdkit-mcp](https://github.com/JangYS0/nerdkit-mcp)** — Local Node.js `stdio` MCP server (`redact_har_secrets`, `analyze_postgres_explain`, `calculate_llm_vram`, `lint_mcp_config`) · [Browser MCP Inspector](https://global-utils.com/en/mcp-inspector)
-- **[openapi-zod-lint](https://github.com/JangYS0/openapi-zod-lint)** — OpenAPI 3.1 & LLM Structured Output strict JSON Schema linter CLI · [Browser OpenAPI Converter](https://global-utils.com/en/openapi-converter)
-- **[edge-crypto-check](https://github.com/JangYS0/edge-crypto-check)** — Detect Node-only `crypto`/`Buffer`/`fs` APIs in Edge Middleware & Workers
-- **[llm-vram-calc](https://github.com/JangYS0/llm-vram-calc)** — Estimate GQA & DeepSeek MLA KV-cache GPU VRAM · [Browser GPU VRAM Calculator](https://global-utils.com/en/gpu-vram-calculator)
+---
+
+#### Core Stack
+![Java](https://img.shields.io/badge/Java-17%2B-334155?style=flat-square)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.x-166534?style=flat-square)
+![JPA](https://img.shields.io/badge/JPA_%2F_MyBatis-334155?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1e3a8a?style=flat-square)
+![Oracle](https://img.shields.io/badge/Oracle_%2F_Tibero-7f1d1d?style=flat-square)
+![ALTIBASE](https://img.shields.io/badge/ALTIBASE_%2F_MariaDB-334155?style=flat-square)
+![Vue 3](https://img.shields.io/badge/Vue_3-14532d?style=flat-square)
+
+#### Enterprise Backend Highlights
+- **Payment Integrity & Financial Systems (Woori Card, LG PAY):** Built easy-payment approval/cancellation flows with duplicate-request blocking & timeout auto-rollback, plus MyData 1st/2nd standard API portals.
+- **Zero-Incident Operations & Query Tuning (KT GiGA Genie):** Maintained **4+ consecutive years with 0 critical incidents** on auth, subscription, and billing back-office; cut bulk-query API latency by **~30%** via execution-plan analysis and composite index redesign.
+- **Settlement Automation (KT Cloud Marketplace):** Automated partner onboarding, review, contract, and settlement pipelines with Spring Boot/JPA & Vue 3, cutting manual processing time by **~50%**.
+
+---
+
+#### Open-Source Zero-Dependency CLI Tools (MIT)
+
+| Area | Repository | Description | Web Tool |
+|---|---|---|---|
+| **DB / SQL** | **[pg-explain-hotspot](https://github.com/JangYS0/pg-explain-hotspot)** | PostgreSQL `EXPLAIN (ANALYZE, BUFFERS, FORMAT JSON)` hotspot & row-skew detector | [SQL Explain Visualizer](https://global-utils.com/en/sql-explain-visualizer) |
+| **Security** | **[jwt-audit-cli](https://github.com/JangYS0/jwt-audit-cli)** | Offline JWT decoder & claim security auditor (`alg:none`, missing `exp`/`iss`/`aud`) | [JWT Decoder](https://global-utils.com/en/jwt-decoder) |
+| **Privacy** | **[har-redact](https://github.com/JangYS0/har-redact)** | Scrub Bearer tokens, cookies, query & GraphQL secrets from Chrome `.har` exports | [HAR Analyzer](https://global-utils.com/en/har-analyzer) |
+| **Backend ID** | **[uuidv7-inspect](https://github.com/JangYS0/uuidv7-inspect)** | RFC 9562 UUIDv7 generator & 48-bit timestamp decoder CLI | [UUID Generator](https://global-utils.com/en/uuid-generator) |
+| **Security** | **[csp-lint-cli](https://github.com/JangYS0/csp-lint-cli)** | Static Content-Security-Policy (CSP) XSS header auditor CLI | [CSP Generator](https://global-utils.com/en/csp-generator) |
+| **Security** | **[redos-lint](https://github.com/JangYS0/redos-lint)** | Static linter for catastrophic backtracking (ReDoS) regex patterns | [Regex Visualizer](https://global-utils.com/en/regex-visualizer) |
+| **MCP / AI** | **[nerdkit-mcp](https://github.com/JangYS0/nerdkit-mcp)** | Local Node.js `stdio` MCP server (`redact_har_secrets`, `analyze_postgres_explain`, `calculate_llm_vram`) | [MCP Inspector](https://global-utils.com/en/mcp-inspector) |
+| **API / Schema** | **[openapi-zod-lint](https://github.com/JangYS0/openapi-zod-lint)** | OpenAPI 3.0/3.1 & LLM Structured Output JSON Schema linter | [OpenAPI Converter](https://global-utils.com/en/openapi-converter) |
+| **Runtime** | **[edge-crypto-check](https://github.com/JangYS0/edge-crypto-check)** | Detect Node-only `crypto`/`Buffer`/`fs` APIs in Edge Middleware & Workers | [NerdKit](https://global-utils.com/en) |
+| **AI Infra** | **[llm-vram-calc](https://github.com/JangYS0/llm-vram-calc)** | Estimate GQA & DeepSeek MLA KV-cache GPU VRAM sizing | [GPU VRAM Calculator](https://global-utils.com/en/gpu-vram-calculator) |
