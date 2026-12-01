@@ -1,6 +1,6 @@
 ### Yunseok Jang (장윤석) — Senior Backend Engineer
 
-> **Note:** 실무 금융·통신 Java/Spring 코드는 사내 비공개 저장소이며, 개인 GitHub에는 **결제·정산 레퍼런스 아키텍처(Java 21/Spring Boot)**와 **DB·보안 유틸리티 CLI**를 공개하고 있습니다.
+> **Note:** 실무 금융·통신 Java/Spring 코드는 사내 비공개 저장소이며, 개인 GitHub에는 **결제·정산 레퍼런스 아키텍처**(Java 21/Spring Boot)와 **DB·보안 유틸리티 CLI**를 공개하고 있습니다.
 
 10+ years building and operating high-reliability **Java / Spring** backend systems across **financial payment** (Woori Card, LG PAY) and **telecom / cloud** (KT GiGA Genie, KT Cloud) domains.
 
