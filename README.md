@@ -46,4 +46,9 @@
 | **MCP / AI** | **[nerdkit-mcp](https://github.com/JangYS0/nerdkit-mcp)** | Local Node.js `stdio` MCP server (`redact_har_secrets`, `analyze_postgres_explain`, `calculate_llm_vram`) | [MCP Inspector](https://global-utils.com/en/mcp-inspector) |
 | **API / Schema** | **[openapi-zod-lint](https://github.com/JangYS0/openapi-zod-lint)** | OpenAPI 3.0/3.1 & LLM Structured Output JSON Schema linter | [OpenAPI Converter](https://global-utils.com/en/openapi-converter) |
 | **Runtime** | **[edge-crypto-check](https://github.com/JangYS0/edge-crypto-check)** | Detect Node-only `crypto`/`Buffer`/`fs` APIs in Edge Middleware & Workers | [NerdKit](https://global-utils.com/en) |
-| **AI Infra** | **[llm-vram-calc](https://github.com/JangYS0/llm-vram-calc)** | Estimate GQA & DeepSeek MLA KV-cache GPU VRAM sizing | [GPU VRAM Calculator](https://global-utils.com/en/gpu-vram-calculator) |
+| **AI Infra** | **[llm-vram-calc](https://github.com/JangYS0/llm-vram-calc)** | Estimate GQA, DeepSeek HCA+CSA, and Qwen3.5 Gated DeltaNet GPU VRAM sizing | [GPU VRAM Calculator](https://global-utils.com/en/gpu-vram-calculator) |
+
+#### Featured Zero-Upload Browser AI Cost & Engineering Calculators — [NerdKit](https://global-utils.com/en)
+- **[Dec 2026 Frontier LLM Token & Cost Calculator](https://global-utils.com/en/llm-token-calculator)** — 31 official models (Gemini Helium, GPT-6.3 Astra, Claude Fable 5.2/5.5, DeepSeek V4.1, Qwen4-Max, Grok 4.7, Mistral Large 4/Small 4, Llama 4) with Batch/Priority/Off-Peak tiers & cache write break-even.
+- **[Multi-Turn AI Agent Loop & GPU TCO Calculator](https://global-utils.com/en/ai-agent-cost-calculator)** — Per-turn quadratic carry-forward context math, multimodal/search/RAG fees, and 730h/mo self-hosted GPU break-even.
+- **[Dec 2026 31-Model Pricing Cheat Sheet (Public Gist)](https://gist.github.com/JangYS0/a326e73c679fe8ad9f85148a3b3e1690)** — Copy-ready Markdown pricing matrix.
