@@ -33,6 +33,9 @@
 
 ---
 
+#### Systems Engineering Lab & Live Benchmarks
+- **[jangys0.github.io](https://jangys0.github.io/)** ([한국어 허브](https://jangys0.github.io/ko/)) — Interactive KV-cache VRAM sizer, PostgreSQL `EXPLAIN BUFFERS` disk-spill calculator, strict LLM JSON Schema linter, and CLI specifications.
+
 #### Open-Source Zero-Dependency CLI Tools (MIT) — [NerdKit](https://global-utils.com/en)
 
 | Area | Repository | Description | Web Tool |
