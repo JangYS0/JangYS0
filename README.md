@@ -50,6 +50,9 @@
 | **API / Schema** | **[openapi-zod-lint](https://github.com/JangYS0/openapi-zod-lint)** | OpenAPI 3.0/3.1 & LLM Structured Output JSON Schema linter | [OpenAPI Converter](https://global-utils.com/en/openapi-converter) |
 | **Runtime** | **[edge-crypto-check](https://github.com/JangYS0/edge-crypto-check)** | Detect Node-only `crypto`/`Buffer`/`fs` APIs in Edge Middleware & Workers | [NerdKit](https://global-utils.com/en) |
 | **AI Infra** | **[llm-vram-calc](https://github.com/JangYS0/llm-vram-calc)** | Estimate GQA, DeepSeek HCA+CSA, and Qwen3.5 Gated DeltaNet GPU VRAM sizing | [GPU VRAM Calculator](https://global-utils.com/en/gpu-vram-calculator) |
+| **ORM / DDL** | **[sql-to-drizzle-cli](https://github.com/JangYS0/sql-to-drizzle-cli)** | Convert PostgreSQL/MySQL DDL to Drizzle ORM & Prisma schemas offline | [SQL to Drizzle](https://global-utils.com/en/sql-to-drizzle) |
+| **Kubernetes** | **[compose-to-k8s-cli](https://github.com/JangYS0/compose-to-k8s-cli)** | Translate Docker Compose services to K8s manifests (`/bin/sh -c`, `Mi`/`Gi`, RFC 1123) | [Compose to K8s](https://global-utils.com/en/docker-to-k8s) |
+| **Design CSS** | **[tailwind-oklch-cli](https://github.com/JangYS0/tailwind-oklch-cli)** | Generate Tailwind CSS v4 `@theme` 50–950 OKLCH ramps with WCAG 2.1 contrast | [Tailwind v4 Studio](https://global-utils.com/en/tailwind-v4-theme) |
 
 #### Featured Zero-Upload Browser AI Cost & Engineering Calculators — [NerdKit](https://global-utils.com/en)
 - **[Dec 2026 Frontier LLM Token & Cost Calculator](https://global-utils.com/en/llm-token-calculator)** — 31 official models (Gemini Helium, GPT-6.3 Astra, Claude Fable 5.2/5.5, DeepSeek V4.1, Qwen4-Max, Grok 4.7, Mistral Large 4/Small 4, Llama 4) with Batch/Priority/Off-Peak tiers & cache write break-even.
